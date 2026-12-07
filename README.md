@@ -12,7 +12,7 @@
   ### Languages
   <p>
 <img src="https://img.shields.io/badge/Python-4.3%25-3572A5?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/HTML-21.8%25-e34c26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
+<img src="https://img.shields.io/badge/HTML-21.7%25-e34c26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
 <img src="https://img.shields.io/badge/JavaScript-27.8%25-f1e05a?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
 <img src="https://img.shields.io/badge/CSS-0.4%25-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />
 <img src="https://img.shields.io/badge/ShaderLab-0.3%25-222c37?style=for-the-badge&logo=shaderlab&logoColor=white" alt="ShaderLab" />
